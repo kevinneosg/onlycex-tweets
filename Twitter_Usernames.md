@@ -1,0 +1,140 @@
+# Cryptocurrency Twitter/X Usernames
+
+Based on the Binance Projects list, here are the official Twitter/X usernames:
+
+## Major Cryptocurrencies
+- Zcash: @zcash
+- Dogecoin: @dogecoin
+- Uniswap: @Uniswap
+- TRON: @tronfoundation
+- Horizen: @horizenglobal
+- Dash: @Dashpay
+- Sui: @SuiNetwork
+- Cardano: @Cardano
+- Starknet: @Starknet
+- Internet Computer: @dfinity
+- Litecoin: @LitecoinProject
+- Chainlink: @chainlink
+- Avalanche: @avax
+- Ethena: @ethena_labs
+- Pump.fun: @pumpdotfun
+- NEAR Protocol: @NEARProtocol
+- Bittensor: @bittensor_
+- Hedera: @hedera
+- Filecoin: @Filecoin
+- Pepe: @pepecoineth
+- Aave: @aave
+- OFFICIAL TRUMP: @officialdjtcoin
+- ZKsync: @zksync
+- World Liberty Financial: @worldlibertyfi
+- Aptos: @Aptos
+- Pudgy Penguins: @pudgypenguins
+- Virtuals Protocol: @virtuals_io
+- Worldcoin: @worldcoin
+- Arbitrum: @arbitrum
+- Allora: @AlloraNetwork
+- Polkadot: @Polkadot
+- Sei: @SeiNetwork
+- dogwifhat: @dogwifcoin
+- Bitcoin Cash: @BitcoinCash
+- Artificial Superintelligence Alliance: @ASI_Alliance
+- Bonk: @bonk_inu
+- Polygon: @0xPolygon
+- Gala: @GoGalaGames
+- Toncoin: @ton_blockchain
+- Maple Finance: @maplefinance
+- Stellar: @StellarOrg
+- PancakeSwap: @PancakeSwap
+- Curve DAO Token: @CurveFinance
+- WalletConnect Token: @WalletConnect
+- Numeraire: @numerai
+- Ethereum Classic: @eth_classic
+- Nillion: @nillionnetwork
+- Optimism: @Optimism
+- ether.fi: @ether_fi
+- Pendle: @pendle_fi
+- KAITO: @KaitoAI
+- Shiba Inu: @Shibtoken
+- Mina: @MinaProtocol
+- Sonic: @SonicSVM
+- FLOKI: @RealFlokiInu
+- Render: @rendernetwork
+- EigenLayer: @eigenlayer
+- Neiro: @NeiroOnEth
+- Ondo: @OndoFinance
+- Lido DAO: @LidoFinance
+- Linea: @LineaBuild
+- Lagrange: @lagrangedev
+- Plume: @PlumNetwork
+- Celestia: @CelestiaOrg
+- Injective: @Injective_
+- Cosmos: @cosmos
+- Algorand: @Algorand
+- Arweave: @ArweaveEco
+- Lista DAO: @Lista_DAO
+- dYdX: @dYdX
+- Arkham: @ArkhamIntel
+- Wormhole: @wormhole
+- 0G: @0G_labs
+- aixbt: @aixbt_agent
+- VeChain: @vechainofficial
+- Oasis: @OasisProtocol
+- Terra Classic: @terra_money
+- Initia: @initia
+- Conflux: @Conflux_Network
+- THORChain: @THORChain
+- Peanut the Squirrel: @pnutsolana
+- Ethereum Name Service: @ENS
+- Basic Attention Token: @AttentionToken
+- Neo: @Neo_Blockchain
+- Raydium: @RaydiumProtocol
+- Livepeer: @Livepeer
+- THENA: @ThenaFi_
+- 1inch: @1inch
+- SushiSwap: @SushiSwap
+- ORDI: @ordi_token
+- Reserve Rights: @reserveprotocol
+- Hemi: @hemi_xyz
+- LayerZero: @LayerZero_Labs
+- Movement: @movementlabsxyz
+- Quant: @quant_network
+- JasmyCoin: @JasmyMGT
+- Berachain: @berachain
+- Immutable: @Immutable
+- yearn.finance: @yearnfi
+
+## Meme/Community Tokens
+- Kite: (multiple projects with this name, unclear which one)
+- Aster: (multiple projects, needs clarification)
+- Banana For Scale: @bananagunbot
+- Plasma: (needs clarification)
+- Momentum: (multiple projects)
+- Resolv: @ResolvLabs
+- Verge: @vergecurrency
+- Meteora: @MeteoraAG
+- Caldera: @Calderaxyz
+- Enso: @enso_finance
+- Dusk: @DuskFoundation
+- Tellor: @WeAreTellor
+- Lorenzo Protocol: @LorenzoProtocol
+- Lisk: @LiskHQ
+- Treasure: @Treasure_DAO
+- Avantis: @AvantisLabs
+- Decred: @decredproject
+- CZ's Dog: (meme token, unclear)
+- Nano: @nano
+- Tutorial: (unclear project)
+- Alchemix: @AlchemixFi
+- YieldBasis: @yieldbasis
+- Secret: @SecretNetwork
+- AWE: (needs clarification)
+- DoubleZero: @double_zero_
+- Mubarak: (meme token)
+- Turtle: (needs clarification)
+- Sapien: @sapien_network
+- Santos FC Fan Token: @socios
+- Mira: (multiple projects)
+- Falcon Finance: (needs clarification)
+- Four: (needs clarification)
+
+Note: Some tokens may have unofficial or fan-run accounts. Always verify authenticity through official project websites.
