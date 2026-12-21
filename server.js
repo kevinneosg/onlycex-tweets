@@ -16,6 +16,10 @@ app.use(express.static(__dirname));
 
 console.log('✅ Middlewares loaded');
 
+function isServiceDiscontinued(error) {
+    return error.response?.status === 410 && error.response.data?.code === 'service_discontinued';
+}
+
 // API proxy endpoint
 app.get('/api/twitter/timeline/:username', async (req, res) => {
     const { username } = req.params;
@@ -35,7 +39,6 @@ app.get('/api/twitter/timeline/:username', async (req, res) => {
     try {
         // Try different API endpoints that TwitterAPI.io might use
         let response;
-        let lastError;
         
         // Method 1: Try Advanced Search API (correct endpoint per TwitterAPI.io docs)
         const query = `from:${username} include:nativeretweets`;
@@ -58,7 +61,7 @@ app.get('/api/twitter/timeline/:username', async (req, res) => {
             console.log(`Response structure:`, JSON.stringify(response.data, null, 2).substring(0, 1000));
         } catch (err) {
             console.log(`❌ Method 1 failed: ${err.response?.status || err.message}`);
-            lastError = err;
+            if (isServiceDiscontinued(err)) throw err;
             
             // Method 2: Try search endpoint as fallback
             console.log(`Method 2: Trying /twitter/search for @${username}`);
@@ -79,7 +82,7 @@ app.get('/api/twitter/timeline/:username', async (req, res) => {
                 console.log(`✅ Method 2 success for @${username}`);
             } catch (err2) {
                 console.log(`❌ Method 2 failed: ${err2.response?.status || err2.message}`);
-                lastError = err2;
+                if (isServiceDiscontinued(err2)) throw err2;
                 
                 // Method 3: Try v2 endpoint
                 console.log(`Method 3: Trying /v2/tweets/search/recent for @${username}`);

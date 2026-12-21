@@ -393,6 +393,7 @@
         const API_BASE_URL = window.location.origin; // Uses the same origin as the page
         const USE_LOCAL_SERVER = true; // Set to true when using Node.js server
         
+        const SERVICE_DISCONTINUED = Symbol('service_discontinued');
         let monitoringInterval = null;
         let latestTweets = {};
         let previousTweets = {};
@@ -524,6 +525,13 @@
             try {
                 for (const username of usernames) {
                     const result = await fetchUserTweet(username);
+                    if (result === SERVICE_DISCONTINUED) {
+                        // Keep the last complete snapshot instead of saving a partial refresh.
+                        latestTweets = previousTweets;
+                        container.textContent = 'TwitterAPI.io has discontinued service. Monitoring stopped.';
+                        stopMonitoring();
+                        return;
+                    }
                     if (result) successCount++;
                     else errorCount++;
                 }
@@ -553,6 +561,12 @@
                 
                 const response = await fetch(url);
                 
+                if (response.status === 410) {
+                    const body = await response.json().catch(() => null);
+                    if (body?.details?.code === 'service_discontinued' || body?.code === 'service_discontinued') {
+                        return SERVICE_DISCONTINUED;
+                    }
+                }
                 if (!response.ok) {
                     console.error(`Failed to fetch tweets for @${username}: ${response.status} ${response.statusText}`);
                     return false;
